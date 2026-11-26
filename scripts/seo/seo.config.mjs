@@ -292,6 +292,25 @@ export const PAGES = [
             dateModified: "2026-10-20",
         },
     },
+    {
+        file: "blogs/industrial-wastewater-treatment-plant-selection-guide.html",
+        path: "/blogs/industrial-wastewater-treatment-plant-selection-guide",
+        index: true,
+        title: "Industrial Wastewater Treatment Plant",
+        description:
+            "Learn how to choose the right industrial wastewater treatment plant for your factory. Explore technologies, capacity, costs and key selection factors.",
+        breadcrumb: [
+            ["Home", "index.html"],
+            ["Blogs", "blogs.html"],
+            ["Industrial Wastewater Treatment Plant", "blogs/industrial-wastewater-treatment-plant-selection-guide.html"],
+        ],
+        article: {
+            headline: "How to Choose the Right Industrial Wastewater Treatment Plant for Your Factory",
+            image: { path: "assets/images/blog/industrial-wastewater-treatment-plant.webp", width: 1200, height: 900 },
+            datePublished: "2026-11-26",
+            dateModified: "2026-11-26",
+        },
+    },
 
     {
         file: "404.html",
