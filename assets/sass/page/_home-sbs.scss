@@ -1107,15 +1107,72 @@
     }
 }
 
-// Insights: two articles, so the cards split the full row (60/40 on hover)
-// instead of the template's 50/25/25 layout for three
+// Insights: four articles in one row. The open (active / hovered) card
+// takes 40% and the other three 20% each; flex-shrink absorbs the gaps.
 @media(min-width:992px) {
+    .wpo-blog-section-s2 {
+        padding-bottom: 60px;
+
+        // cards keep their own height so the open card does not stretch to
+        // the closed cards' image + title height (empty band under it)
+        .blog-wrapper {
+            align-items: flex-start;
+        }
+    }
+
     .wpo-blog-section-s2 .blog-card {
-        width: 40%;
+        width: 20%;
+        min-width: 0;
 
         &.active,
         &:hover {
-            width: 60%;
+            width: 40%;
+
+            // overlay pinned to the bottom of the photo, so long titles grow
+            // upwards instead of spilling below the image
+            .image::before {
+                height: 75%;
+            }
+
+            .content {
+                position: absolute;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                margin-top: 0;
+                padding: 0 40px 36px;
+
+                @media(max-width:1350px) {
+                    margin-top: 0;
+                    padding: 0 28px 26px;
+                }
+
+                ul {
+                    padding-bottom: 12px;
+                }
+
+                span {
+                    max-width: 520px;
+                }
+            }
         }
+
+        // narrow closed cards: keep long titles readable
+        &:not(.active) .content span {
+            font-size: 20px;
+
+            @media(max-width:1350px) {
+                font-size: 17px;
+            }
+        }
+    }
+}
+
+// Tablet: two cards per row instead of four stacked full-width cards
+@media(min-width:576px) and (max-width:991px) {
+    .wpo-blog-section-s2 .blog-wrapper .blog-card,
+    .wpo-blog-section-s2 .blog-wrapper .blog-card.active,
+    .wpo-blog-section-s2 .blog-wrapper .blog-card:hover {
+        width: calc(50% - 15px);
     }
 }
