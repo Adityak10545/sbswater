@@ -20,7 +20,7 @@ export const INTEGRATIONS = {
     gaMeasurementId: "G-NNJEKH2XJY",
     // Content of the google-site-verification meta tag (HTML-tag method).
     // Not needed if the domain is verified via DNS.
-    googleSiteVerification: "",
+    googleSiteVerification: "nxW91jVx43A5gRA6zg2I1187sUHjEpVbL9qGkrTc1-c",
 };
 
 export const SITE_NAME = "SBS Water & Infra Projects Private Limited";
@@ -309,6 +309,25 @@ export const PAGES = [
             image: { path: "assets/images/blog/industrial-wastewater-treatment-plant.webp", width: 1200, height: 900 },
             datePublished: "2026-11-26",
             dateModified: "2026-11-26",
+        },
+    },
+    {
+        file: "blogs/etp-plant-manufacturer-in-india.html",
+        path: "/blogs/etp-plant-manufacturer-in-india",
+        index: true,
+        title: "ETP Plant Manufacturer in India: How to Choose the Best",
+        description:
+            "Looking for an ETP plant manufacturer in India? Learn how to compare technologies, project costs, compliance, engineering expertise and after-sales support.",
+        breadcrumb: [
+            ["Home", "index.html"],
+            ["Blogs", "blogs.html"],
+            ["ETP Plant Manufacturer in India", "blogs/etp-plant-manufacturer-in-india.html"],
+        ],
+        article: {
+            headline: "Industrial ETP Plant Manufacturer in India: How to Select the Right Project Partner",
+            image: { path: "assets/images/blog/etp-plant-manufacturer-india.webp", width: 1200, height: 900 },
+            datePublished: "2026-12-05",
+            dateModified: "2026-12-05",
         },
     },
 
